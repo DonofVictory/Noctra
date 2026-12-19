@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Noctra is a concept car showroom in live 3D. Walk around twelve cars, look inside and choose your colour." />
+    <title>Noctra</title>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Shown straight away while the rest loads. Keep the words the same as `home.garage` in src/config/site.ts. -->
+      <div class="home" id="boot" data-live="true">
+        <div class="story">
+          <div class="stage">
+            <picture class="still">
+              <source media="(max-aspect-ratio: 11/20)" srcset="/stills/opening-phone.webp" />
+              <source media="(max-aspect-ratio: 19/20)" srcset="/stills/opening-tablet.webp" />
+              <img src="/stills/opening-desktop.webp" alt="" fetchpriority="high" />
+            </picture>
+            <div class="scrim"></div>
+          </div>
+          <section class="scene hero" style="--steps: 1; --gap: 1">
+            <div class="pane"><div class="words"><h1>Noctra</h1><p>Find the car you’ll think about at night.</p><a class="button" href="/cars">Browse cars</a></div><p class="opening-note">Opening the garage</p></div>
+          </section>
+        </div>
+      </div>
+      <script>if (location.pathname !== '/') document.getElementById('boot').remove()</script>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
